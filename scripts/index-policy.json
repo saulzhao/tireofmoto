@@ -1,6 +1,6 @@
 {
  "$comment": "tireofmoto 索引白名单。status: noindex=永久不索引, keep=保留待补厚(暂不索引), merge=301到canonical, indexed=已补厚复核通过(恢复索引并进 sitemap)。编辑型文章不在此列表，构建时按“posts 目录里除模型页和旧 noindex 页之外的都算编辑型”自动收录。",
- "updated": "2026-11-04",
+ "updated": "2026-12-02",
  "base": [
   {
    "url": "https://tireofmoto.com/",
@@ -152,7 +152,6 @@
   "2026-02-07-honda-cbr500r-tire-sizes",
   "2026-02-07-motorcycle-tire-age-vs-milage-guide",
   "2026-02-08-harley-breakout-tire-sizes",
-  "2026-02-08-motorcycle-tire-matching-guide",
   "2026-02-08-suzuki-v-strom-1050-tire-sizes",
   "2026-02-09-best-motorcycle-puncture-repair-kit",
   "2026-02-09-yamaha-r1-tire-sizes"
