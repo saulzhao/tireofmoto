@@ -30,6 +30,9 @@ https://www.tireofmoto.com/* https://tireofmoto.com/:splat 301
 # 743：旧 TT/TL 页 301 到新文（老板 20261028 定）
 /posts/2026-01-24-tubeless-vs-tube-motorcycle-tires/ /posts/2026-11-30-tube-type-vs-tubeless-motorcycle-tires/ 301
 
+# 854：旧胎压指南 301 到新文（老板 20261123 定）
+/posts/2026-01-26-motorcycle-tire-pressure-guide/ /posts/2026-12-09-max-pressure-motorcycle-tire-sidewall/ 301
+
 # 835：旧平衡标记页 301 到新文（老板 20261123 定）
 /posts/2026-02-05-motorcycle-tire-balancing-guide/ /posts/2026-12-07-red-yellow-dots-motorcycle-tires/ 301
 
