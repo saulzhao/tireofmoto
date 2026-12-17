@@ -40,3 +40,7 @@ https://www.tireofmoto.com/* https://tireofmoto.com/:splat 301
 /posts/2026-02-08-motorcycle-tire-matching-guide/ /posts/2026-12-02-mixing-motorcycle-tires-front-rear/ 301
 
 /* /404.html 404
+
+# 903：两个旧摆振页 301 到新文（老板 20261123 定）
+/posts/2026-01-31-motorcycle-wobbles-at-high-speed-fix/ /posts/2026-12-17-motorcycle-wobble-weave-tire-causes/ 301
+/posts/2026-01-31-motorcycle-wobbles-at-speed-fix/ /posts/2026-12-17-motorcycle-wobble-weave-tire-causes/ 301
